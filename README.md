@@ -9,7 +9,7 @@ I care about code that is secure, tested and easy to change, and I enjoy taking 
 
 ## 🚀 Featured project
 
-### [Employee Shift Management](https://github.com/ChristosPentelas/Employee-Shift-Management)
+### [Employee Management App](https://github.com/ChristosPentelas/Employee-Shift-Management)
 
 A full-stack app that gives small and medium companies a simple, professional workspace instead of WhatsApp or Instagram group chats.
 It started as my bachelor thesis (delivered Feb 2026), and since then I've been reworking it toward production quality.
