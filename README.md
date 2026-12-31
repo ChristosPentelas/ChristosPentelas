@@ -58,7 +58,7 @@ It started as my bachelor thesis (delivered Feb 2026), and since then I've been 
 
 ## 🎯 Looking for
 
-An **Erasmus+ traineeship** in software engineering, available from **September 2027**.
+An traineeship in software engineering, available from **September 2027**.
 Especially interested in full-stack and backend roles, on-site, hybrid or remote.
 
 ## 📫 Get in touch
